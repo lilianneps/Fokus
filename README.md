@@ -1,50 +1,115 @@
-# Welcome to your Expo app 👋
+# ⏱️ Fokus App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile desenvolvido com **React Native + Expo**, baseado na técnica **Pomodoro**, com o objetivo de ajudar na gestão de tempo, foco e produtividade.
 
-## Get started
+---
 
-1. Install dependencies
+## 📱 Sobre o projeto
 
-   ```bash
-   npm install
-   ```
+O **Fokus App** permite alternar entre períodos de foco e descanso (curto e longo), auxiliando na organização de tarefas e aumento da produtividade.
 
-2. Start the app
+Este projeto foi desenvolvido com foco em **prática de desenvolvimento mobile**, **componentização** e **controle de estado em React Native**.
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## ✨ Funcionalidades
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+* ⏳ Temporizador regressivo (Pomodoro)
+* 🔄 Alternância entre:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+  * Foco (25 min)
+  * Pausa curta (5 min)
+  * Pausa longa (15 min)
+* ▶️ Iniciar / ⏸️ Pausar o timer
+* 🎨 Interface simples e intuitiva
+* 🧩 Componentização com React Native
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## 🛠️ Tecnologias utilizadas
 
-```bash
-npm run reset-project
+* React Native
+* Expo
+* JavaScript (ES6+)
+* React Hooks (`useState`, `useRef`)
+
+---
+
+## 📸 Preview
+
+> (adicione aqui prints do app depois 👇)
+
+```
+/assets/preview1.png
+/assets/preview2.png
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🚀 Como executar o projeto
 
-To learn more about developing your project with Expo, look at the following resources:
+### Pré-requisitos
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+* Node.js instalado
+* Expo CLI
 
-## Join the community
+### Passos
 
-Join our community of developers creating universal apps.
+```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/fokus-app.git
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+# Acesse a pasta
+cd fokus-app
+
+# Instale as dependências
+npm install
+
+# Rode o projeto
+npx expo start
+```
+
+---
+
+## 📂 Estrutura do projeto
+
+```
+/components
+  /FokusButton
+  /Timer
+  /Icons
+
+/app
+  index.js
+
+/assets
+  /Imagens
+```
+
+---
+
+## 📌 Aprendizados
+
+Durante o desenvolvimento deste projeto, foram praticados:
+
+* Gerenciamento de estado com React Hooks
+* Manipulação de tempo com `setInterval`
+* Criação de componentes reutilizáveis
+* Organização de projeto em React Native
+* Controle de ciclo de vida de timers
+
+---
+
+## 👩‍💻 Autora
+
+Desenvolvido por **Lilianne Maia**
+
+* 💼 Estagiária em Qualidade de Software
+* 🎓 Estudante de ADS – PUC Minas
+* 🌱 Focada em desenvolvimento e testes de software
+
+---
+
+## 📄 Licença
+
+Este projeto foi desenvolvido para fins educacionais.
